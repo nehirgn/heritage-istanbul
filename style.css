@@ -1351,3 +1351,52 @@ p {
     color: var(--light);
     border-color: var(--accent);
 }
+
+/* filtreleme no result */
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 30px auto;
+    border: 1px solid var(--border);
+    background-color: var(--light);
+    max-width: 1200px;
+}
+
+.no-results h3 {
+    font-size: 38px;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.no-results p {
+    font-size: 15px;
+    color: var(--secondary);
+    margin-bottom: 10px;
+
+} /* no result kombinasyonları*/
+
+/* kadıköy */
+#stories:has(#district-1:checked):has(#type-1:checked) .no-results,
+#stories:has(#district-1:checked):has(#type-3:checked) .no-results,
+#stories:has(#district-1:checked):has(#type-4:checked) .no-results,
+#stories:has(#district-1:checked):has(#type-5:checked) .no-results,
+
+/* maltepe */
+#stories:has(#district-2:checked):has(#type-2:checked) .no-results,
+#stories:has(#district-2:checked):has(#type-3:checked) .no-results,
+#stories:has(#district-2:checked):has(#type-4:checked) .no-results,
+#stories:has(#district-2:checked):has(#type-5:checked) .no-results,
+#stories:has(#district-2:checked):has(#type-6:checked) .no-results,
+
+/* üsküdar */
+#stories:has(#district-3:checked):has(#type-1:checked) .no-results,
+
+/* şile */
+#stories:has(#district-4:checked):has(#type-1:checked) .no-results,
+#stories:has(#district-4:checked):has(#type-2:checked) .no-results,
+#stories:has(#district-4:checked):has(#type-3:checked) .no-results,
+#stories:has(#district-4:checked):has(#type-4:checked) .no-results,
+#stories:has(#district-4:checked):has(#type-5:checked) .no-results {
+    display: block;
+}
