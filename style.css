@@ -1,3 +1,4 @@
+/* 1. GENEL AYARLAR */
 :root {
     --cream: #F5F0E6;
     --beige: #EAE0D1;
@@ -9,23 +10,26 @@
     --dark: #35271E;
 }
 
+/* boşluklar, border-box, kenarlık ve iç boşluklar. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* yumuşak kaydırma */
 html {
     scroll-behavior: smooth;
 }
 
+/*genel arka plan, yazı rengi ve font */
 body {
     background-color: var(--cream);
     color: var(--brown);
     font-family: "Inter", sans-serif;
     line-height: 1.6;
 }
-
+/* başlıklar font */
 h1, h2, h3 {
     font-family: "Instrument Serif", serif;
     font-weight: 400;
@@ -36,12 +40,14 @@ p {
     font-size: 16px;
 }
 
+/* küçük açıklama başlıkları. */
 .small-title {
     font-size: 11px;
     letter-spacing: 2px;
     margin-bottom: 20px;
 }
 
+/* başlıkların altında çizgi. */
 .decorative-line {
     width: 50px;
     height: 1px;
@@ -50,6 +56,7 @@ p {
 }
 
 
+/* 2. NAVBAR */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -62,12 +69,16 @@ p {
     z-index: 1000;
 }
 
+/* logo bağlantısı */
+
 .logo {
     font-family: "Instrument Serif", serif;
     font-size: 36px;
     color: var(--brown);
     text-decoration: none;
 }
+
+/* logo boyut ve geçiş süresi */
 
 .logo img {
     width: 100px;
@@ -76,6 +87,7 @@ p {
     transition: 0.3s;
 }
 
+/* logo hover */
 .logo img:hover {
     transform: scale(1.05);
 }
@@ -95,16 +107,20 @@ p {
     transition: 0.3s;
 }
 
+/* hover renk ve boyut */
 .nav-links a:hover {
     color: var(--accent);
     transform: scale(1.08);
 }
 
+/* bulunulan sayfayı alt çizgiyle belirtme */
 .nav-links a.active {
     color: var(--accent);
     border-bottom: 1px solid var(--accent);
 }
 
+
+/* 3. BUTONLAR */
 
 .primary-button,
 .secondary-button {
@@ -126,6 +142,8 @@ p {
     background-color: transparent;
 }
 
+/* butonlar hover */
+
 .primary-button:hover,
 .secondary-button:hover {
     background-color: var(--accent);
@@ -134,6 +152,9 @@ p {
     transform: scale(1.03);
 }
 
+/* 4. ANA SAYFA GİRİŞ BÖLÜMÜ */
+
+
 .hero {
     display: flex;
     align-items: center;
@@ -141,14 +162,19 @@ p {
     padding: 70px 8%;
 }
 
+
 .hero-text {
     flex: 1;
 }
+
+/* heritage ana başlık */
 
 .hero h1 {
     font-size: 90px;
     line-height: 1.1;
 }
+
+/* more than a name alt başlık */
 
 .hero h2 {
     font-size: 42px;
@@ -166,6 +192,7 @@ p {
     line-height: 1.8;
 }
 
+/* flex-wrap ile alan olmadığında alt satıra geçmesi */
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -173,6 +200,7 @@ p {
     margin-top: 30px;
 }
 
+/* giriş fotoğrafının bulunduğu alan. */
 .hero-photo {
     flex: 1;
     min-height: 500px;
@@ -186,6 +214,7 @@ p {
     overflow: hidden;
 }
 
+
 .hero-photo img {
     position: absolute;
     width: 100%;
@@ -193,7 +222,7 @@ p {
     object-fit: cover;
 }
 
-
+/* 5. HERITAGE BAŞLIĞI VE PARLAMA ANİMASYONU */
 .heritage-title {
     font-family: "Instrument Serif", serif;
 }
@@ -201,6 +230,8 @@ p {
 .her-part {
     display: inline-block;
 }
+
+/* shimmer effect */
 
 .shimmer {
     background: linear-gradient(
@@ -218,6 +249,7 @@ p {
     animation: goldenShimmer 5s ease-in-out infinite;
 }
 
+
 @keyframes goldenShimmer {
     0%, 25% {
         background-position: 100% 50%;
@@ -228,6 +260,8 @@ p {
     }
 }
 
+
+/* 6. PROJENİN AMACI BÖLÜMÜ */
 
 .project-introduction {
     background-color: var(--light);
@@ -245,6 +279,8 @@ p {
     color: var(--accent);
 }
 
+/* grid alanı iki eşit parçaya böler. */
+
 .introduction-text {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -259,13 +295,14 @@ p {
     line-height: 1.9;
     margin-bottom: 20px;
 }
+/* ayırıcı çizgi */
 
 .introduction-text div:last-child {
     border-left: 1px solid var(--border);
     padding-left: 40px;
 }
 
-
+/* 7. TARİHSEL ARŞİV VE HİKÂYE KARTLARI */
 .stories {
     text-align: center;
     padding: 70px 8%;
@@ -284,6 +321,8 @@ p {
     scroll-margin-top: 140px;
 }
 
+/* story cards fotoğraf-metin */
+
 .story-card {
     display: flex;
     align-items: center;
@@ -295,10 +334,12 @@ p {
     margin: auto;
 }
 
+
 .story-card.reverse {
     flex-direction: row-reverse;
 }
 
+/* story cards foto alanı. */
 .story-photo {
     flex: 1;
     min-height: 350px;
@@ -315,12 +356,16 @@ p {
     flex: 1;
 }
 
+/* story cards names */
+
 .story-number {
     font-size: 11px;
     letter-spacing: 1.5px;
     color: var(--accent);
     text-transform: uppercase;
 }
+
+/* mekan isimleri */
 
 .story-info h3 {
     font-size: 52px;
@@ -333,6 +378,8 @@ p {
     font-weight: 500;
 }
 
+/* konum bilgisi */
+
 .story-info .story-location {
     font-size: 15px;
     color: var(--secondary);
@@ -341,17 +388,25 @@ p {
     margin-bottom: 30px;
 }
 
+/* 8. FİLTRELEME */
+
+/* genel görünüm */
+
 .search-filters {
     max-width: 1200px;
     margin: 30px auto;
     text-align: left;
 }
 
+/* fieldset aynı gruba ait olanları bir arada tutar */
+
 .static-filters fieldset {
     border: 1px solid var(--border);
     padding: 15px;
     margin-bottom: 15px;
 }
+
+/* legend filtre grubunun başlığını gösterir */
 
 .static-filters legend {
     padding: 0 8px;
@@ -368,14 +423,19 @@ p {
     font-size: 13px;
     cursor: pointer;
 }
+/* seçim düğmeleri rengi */
 
 .filter-choices input {
     accent-color: var(--accent);
 }
 
+/* arşivdeki toplam kayıt sayısı */
+
 .archive-count {
     font-size: 13px;
 }
+
+/* ilçeye göre filtreleme. */
 
 #stories:has(#district-1:checked) .story-card:not(.district-1),
 #stories:has(#district-2:checked) .story-card:not(.district-2),
@@ -383,6 +443,8 @@ p {
 #stories:has(#district-4:checked) .story-card:not(.district-4) {
     display: none;
 }
+
+/* mekân türüne göre filtreleme.*/
 
 #stories:has(#type-1:checked) .story-card:not(.type-1),
 #stories:has(#type-2:checked) .story-card:not(.type-2),
@@ -393,6 +455,8 @@ p {
     display: none;
 }
 
+
+/* 9. ANA SAYFADAKİ GALERİ PREVIEW */
 
 .gallery-preview {
     background-color: var(--light);
@@ -405,6 +469,8 @@ p {
     font-size: 52px;
     margin-bottom: 10px;
 }
+
+/* grid üç eşit fotoğraf sütunu  */
 
 .preview-grid {
     display: grid;
@@ -423,19 +489,25 @@ p {
     align-items: center;
     overflow: hidden;
 }
-
+/* foto büyüme efekti */
 .preview-photo img {
     transition: 0.5s;
 }
 
+/* foto hover büyüme */
 .preview-photo:hover img {
     transform: scale(1.05);
 }
+
+/* Fotoğrafların altındaki mekân açıklamaları. */
 
 .preview-item > p {
     font-size: 13px;
     margin-top: 12px;
 }
+
+
+/* 10. GALERİ SAYFASI */
 
 .gallery-heading,
 .about-heading {
@@ -478,6 +550,8 @@ p {
     gap: 25px;
 }
 
+/* galeri foto çerçeve */
+
 .gallery-photo {
     height: 300px;
     background-color: var(--beige);
@@ -498,6 +572,8 @@ p {
     border-color: var(--accent);
 }
 
+/* biyografiye yönlendiren galeri başlıkları */
+
 .gallery-title {
     color: var(--brown);
     text-decoration: none;
@@ -508,6 +584,8 @@ p {
     color: var(--accent);
 }
 
+/* 11. HAKKINDA SAYFASI */
+
 .about-story {
     display: flex;
     align-items: center;
@@ -515,6 +593,7 @@ p {
     padding: 30px 8% 80px;
 }
 
+/* hakkında sayfasındaki ana fotoğrafın çerçevesi */
 .about-photo {
     flex: 1;
     min-height: 450px;
@@ -526,6 +605,8 @@ p {
     position: relative;
     overflow: hidden;
 }
+
+/* fotoğrafı çerçevenin tamamına yerleştir */
 
 .about-photo img {
     position: absolute;
@@ -548,6 +629,9 @@ p {
     line-height: 1.8;
     margin-bottom: 20px;
 }
+
+
+/* 12. PROJENİN YAKLAŞIMI */
 
 .approach {
     background-color: var(--light);
@@ -583,10 +667,14 @@ p {
     font-size: 14px;
 }
 
+/* kartın hover */
+
 .approach-item:hover {
     background-color: var(--beige);
     transform: translateY(-5px);
 }
+
+/* 13. PROJE EKİBİ */
 
 .project-team {
     text-align: center;
@@ -625,6 +713,8 @@ p {
     font-size: 13px;
 }
 
+/* Üniversite ve ders bilgilerinin bulunduğu alan. */
+
 .university-info {
     margin-top: 50px;
 }
@@ -637,13 +727,14 @@ p {
     font-size: 14px;
     margin-top: 5px;
 }
-
+/* 14. BİYOGRAFİ SAYFALARI */
 .biography {
     max-width: 1300px;
     margin: auto;
     padding: 40px 8% 80px;
 }
 
+/* hikâye bölümüne geri dönüş */
 .back-link {
     color: var(--accent);
     text-decoration: none;
@@ -674,6 +765,7 @@ p {
     overflow: hidden;
 }
 
+/* ana fotoğrafın oranını korur */
 .biography-photo img {
     width: auto;
     height: auto;
@@ -682,6 +774,7 @@ p {
     display: block;
 }
 
+/* ana fotoğrafın altındaki açıklama. */
 .photo-caption {
     font-size: 12px;
     margin-top: 10px;
@@ -697,12 +790,17 @@ p {
     margin-bottom: 15px;
 }
 
+/* biyografi metinlerinin yazı boyutu ve satır aralığı */
+
 .biography-text p {
     font-size: 15px;
     line-height: 1.9;
     margin-bottom: 35px;
     white-space: pre-line;
 }
+
+
+/* 15. BİYOGRAFİLERDEKİ MEKÂN BİLGİLERİ */
 
 .location-section {
     border-top: 1px solid var(--border);
@@ -714,7 +812,7 @@ p {
     line-height: 1.9;
     white-space: pre-line;
 }
-
+/* mekân adı, ilçe ve mekân türü */
 .location-details {
     background-color: var(--light);
     border: 1px solid var(--border);
@@ -738,6 +836,9 @@ p {
     overflow: hidden;
 }
 
+
+/* 16. KAYNAKLAR VE REFERANSLAR */
+
 .biography-sources {
     border-top: 1px solid var(--border);
     padding: 40px 0;
@@ -749,6 +850,7 @@ p {
     white-space: pre-line;
 }
 
+/* yönlendiren bağlantılar */
 .biography-sources a {
     color: var(--accent);
     font-size: 13px;
@@ -760,7 +862,7 @@ p {
     color: var(--brown);
     text-decoration: underline;
 }
-
+/* 17. FOTOĞRAFLARIN ORTAK AYARLARI */
 .story-photo img,
 .biography-gallery img,
 .gallery-photos img,
@@ -776,6 +878,7 @@ p {
     object-position: center 30%;
 }
 
+/* önemli kısımlarının kesilmesini önlemek için fotoğraf adresine göre farklı konumlar belirlenmiştir. src*= seçicisi, adresinde belirtilen kelime bulunan fotoğrafları seçer. */
 
 .story-photo img[src*="dilhayat"],
 .story-photo img[src*="hatmi"],
@@ -791,6 +894,9 @@ p {
 .story-photo img[src*="uzum-kizi"] {
     object-position: center 20%;
 }
+
+/* 18. FOTOĞRAFLARI TAM BOYUTTA AÇMA */
+
 
 .biography-photo .photo-link {
     display: flex;
@@ -814,6 +920,8 @@ p {
     cursor: zoom-in;
 }
 
+
+/* 19. SAYFA ALT BÖLÜM */
 
 .footer {
     background-color: var(--dark);
@@ -875,6 +983,7 @@ p {
     padding-top: 20px;
 }
 
+/* 20. BACK TO TOP BUTONU */
 
 #backToTop {
     position: fixed;
@@ -901,6 +1010,8 @@ p {
     transform: scale(1.1);
 }
 
+/* 21. TABLET VE KÜÇÜK EKRAN UYUMLULUĞU */
+
 @media (max-width: 1024px) {
 
     .navbar {
@@ -911,6 +1022,8 @@ p {
         padding: 50px 5%;
         gap: 30px;
     }
+
+    /* başlık boyutları */
 
     .hero h1 {
         font-size: 70px;
@@ -942,8 +1055,7 @@ p {
 
 }
 
-
-/*  MOBILE */
+/* 22. MOBİL EKRAN UYUMLULUĞU */
 
 @media (max-width: 768px) {
 
@@ -960,7 +1072,6 @@ p {
     .nav-links {
         gap: 25px;
     }
-
 
     .hero {
         flex-direction: column;
@@ -1013,7 +1124,6 @@ p {
         padding-left: 0;
     }
 
-
     .stories {
         padding: 50px 6%;
     }
@@ -1054,7 +1164,6 @@ p {
     }
 
 
-
     .gallery-preview {
         padding: 50px 6%;
     }
@@ -1066,7 +1175,6 @@ p {
     .preview-grid {
         grid-template-columns: 1fr;
     }
-
 
 
     .gallery-heading {
@@ -1167,7 +1275,9 @@ p {
         width: 40px;
         height: 40px;
     }
+
 }
+/* 23. ERİŞİLEBİLİRLİK */
 @media (prefers-reduced-motion: reduce) {
 
     html {
@@ -1176,9 +1286,9 @@ p {
 
     .shimmer {
         animation: none;
-    }}
-    
+    }
 
+}
 @supports (animation-timeline: scroll()) {
 
     #backToTop {
@@ -1202,7 +1312,9 @@ p {
     }
 
 }
-/* Team Member Photographs */
+
+
+/* 25. EKİP ÜYELERİNİN FOTOĞRAFLARI */
 
 .team-photo {
     width: 100%;
@@ -1227,7 +1339,7 @@ p {
     }
 
 }
-
+/* 26. BİYOGRAFİLERDEKİ BACK TO ALL BUTONU */
 .biography .primary-button {
     background-color: var(--brown);
     color: var(--light);
