@@ -1351,8 +1351,8 @@ p {
     color: var(--light);
     border-color: var(--accent);
 }
-
 /* 27. FİLTRELEME NO RESULT */
+
 
 .no-results {
     display: none;
@@ -1375,6 +1375,7 @@ p {
     color: var(--secondary);
     margin-bottom: 10px;
 }
+
 
 /* kadıköy */
 
